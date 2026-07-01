@@ -1,3 +1,5 @@
+📖 [中文版](README_CN.md)
+
 # Learn from Mistakes
 
 **Teaching your AI coding agent to grow through experience.**
